@@ -1,0 +1,7 @@
+{
+  "name": "AI Vision QC for Dobot",
+  "description": "An advanced web interface to perform AI-powered quality control inspections using a camera and control a Dobot Magician robotic arm. Users can upload custom AI models, view live camera feeds with object detection, and get detailed part analysis from Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
